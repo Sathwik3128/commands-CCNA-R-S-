@@ -1,0 +1,82 @@
+#### ***Commands***
+
+
+
+Switch>en
+
+Switch#config t
+
+Enter configuration commands, one per line.  End with CNTL/Z.
+
+Switch(config)#vlan 2
+
+Switch(config-vlan)#name cse
+
+Switch(config-vlan)#exit
+
+Switch(config)#interface range ta
+
+Switch(config)#interface range fa
+
+Switch(config)#interface range fastEthernet 0/1 - 5
+
+Switch(config-if-range)#swi
+
+Switch(config-if-range)#switchport mode access
+
+Switch(config-if-range)#sw
+
+Switch(config-if-range)#switchport access vlan 2
+
+Switch(config-if-range)#exit
+
+Switch(config)#vlan 3
+
+Switch(config-vlan)#name it
+
+Switch(config-vlan)#exit
+
+
+
+Switch(config)#interface range fastEthernet 0/6 - 11
+
+Switch(config-if-range)#switc
+
+Switch(config-if-range)#switchport mode access
+
+Switch(config-if-range)#switch
+
+Switch(config-if-range)#switchport access vlan 3
+
+Switch(config-if-range)#exit
+
+Switch(config)#exit
+
+
+
+Switch(config)#interface gi
+
+Switch(config)#interface gigabitEthernet 0/1
+
+Switch(config-if)#swi
+
+Switch(config-if)#switchport mode access
+
+Switch(config-if)#sw
+
+Switch(config-if)#switchport mode trunk
+
+
+
+Switch(config-if)#
+
+
+
+Switch(config-if)#exit
+
+Switch(config)#
+
+Switch(config)#exit
+
+Switch#
+

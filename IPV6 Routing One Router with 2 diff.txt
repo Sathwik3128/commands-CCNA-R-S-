@@ -1,0 +1,36 @@
+#### ***IPV6 Routing One Router with 2 different N/w Pc's for Communicating.***
+
+#### &#x20;
+
+
+
+Router>en
+
+Enter configuration commands, one per line.  End with CNTL/Z.
+
+Router(config)#int g0/0
+
+Router(config-if)#ipv6 address 2001:A::1/64
+
+Router(config-if)#no shutdown
+
+Router(config-if)#
+
+Router(config)#int g0/1
+
+Router(config-if)#ipv6 address  2001:B::1/64
+
+Router(config-if)#no shutdown
+
+Router(config-if)#
+
+Router(config-if)#
+
+Router(config-if)#exit
+
+Router(config)#ipv6 unicast-routing
+
+Router(config)#exit
+
+Router#
+

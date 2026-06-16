@@ -1,0 +1,52 @@
+#### ***Commands for One 3 layer switch is connected to 2 pc's for communicating***
+
+
+
+Switch>en
+
+Switch#conf t
+
+Enter configuration commands, one per line.  End with CNTL/Z.
+
+Switch(config)#int fa0/1
+
+Switch(config-if)#no switchport
+
+Switch(config-if)#ip address 192.168.1.1 255.255.255.0
+
+Switch(config-if)#no shutdown
+
+Switch(config-if)#exit
+
+
+
+Switch(config)#interface fa0/2
+
+Switch(config-if)#no switchport
+
+Switch(config-if)#
+
+
+
+Switch(config-if)#ip address 192.168.2.1 255.255.255.0
+
+Switch(config-if)#no shutdown
+
+Switch(config-if)#exit
+
+Switch(config)#exit
+
+Switch#
+
+
+
+Switch#conf t
+
+Enter configuration commands, one per line.  End with CNTL/Z.
+
+Switch(config)#ip routing
+
+Switch(config)#exit
+
+Switch#
+

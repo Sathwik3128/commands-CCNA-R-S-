@@ -1,0 +1,58 @@
+##### ***IPV6 With 2 Router's and 2 Different n/w Connections and Sending Packets From Source to Destination.***
+
+
+
+Router>en
+
+Router#conf t
+
+Enter configuration commands, one per line.  End with CNTL/Z.
+
+Router(config)#hostname R1
+
+R1(config)#interface g0/0
+
+R1(config-if)#ipv6 address 2001:A::1/64
+
+R1(config-if)#no shutdown
+
+
+
+R1(config-if)#exit
+
+
+
+R1(config)#interface serial 0/0/0
+
+R1(config-if)#ipv6 address 2001:C::1/64
+
+R1(config-if)#no shutdown
+
+
+
+R1(config-if)#exit
+
+R1(config)#ipv6 unicast-routing
+
+R1(config)#exit
+
+R1#en
+
+R1#conf t
+
+Enter configuration commands, one per line.  End with CNTL/Z.
+
+R1(config)#ipv6 route 2001:B::/64 2001:C::2
+
+R1(config)#exit
+
+R1#
+
+R1#wr
+
+Building configuration...
+
+\[OK]
+
+R1#
+

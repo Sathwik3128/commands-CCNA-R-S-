@@ -1,0 +1,36 @@
+#### **Commands to Create Ip address using DHCP:**
+
+
+
+***Step - 1:***
+
+
+
+Router(config)#int gi0/0
+
+Router(config-if)#
+
+Router(config-if)#ip address 10.0.0.1 255.0.0.0
+
+Router(config-if)#no shutdown
+
+
+
+***Step 2:***
+
+
+
+Router(config)#ip dhcp pool lan-10
+
+Router(dhcp-config)#network 10.0.0.0 255.0.0.0
+
+Router(dhcp-config)#default-router 10.0.0.1
+
+Router(dhcp-config)#dns-server 8.8.8.8
+
+Router(dhcp-config)#exit
+
+Router(config)#ip dhcp excluded-address 10.0.0.1
+
+Router#wr
+
